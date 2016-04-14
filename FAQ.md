@@ -33,4 +33,4 @@ Das macht Entwicklung und Scripting in so einem Umfeld, welches ohnehin schon se
 
 Tazer beispielsweise. Oder Kabelbinder dazubauen. Oder die Keybindings vom Cmd-Key (auch Windows-Taste genannt) bei Sanis und Cops so disablen dass das Benutzen eines ATM nicht die Wiederbelebung oder Eskortierung eines Spielers verhindert.
 
-Warum das alles Bugs sind? Weil wir Spieler sind und diese Bugs im Spiel finden. Wir fixen die dann. Selber.
+Warum das alles unserer Meinung nach Bugs sind? Weil wir Spieler sind und uns diese Sachen im Spiel behindern. Wir fixen diese Sachen dann. Selber.
