@@ -35,10 +35,13 @@ Tazer beispielsweise. Oder Kabelbinder dazubauen. Oder die Keybindings vom Cmd-K
 
 Warum das alles unserer Meinung nach Bugs sind? Weil wir Spieler sind und uns diese Sachen im Spiel behindern. Wir fixen diese Sachen dann. Selber.
 
-== Wieso benutzt Ihr xCam statt Eden. Eden ist viel cooler. Und Eure Mission ist doof. Weil kein Eden. Doof.
+## Wieso benutzt Ihr xCam statt Eden. Xcam ist doch viel zu kompliziert.  Eden ist doch viel cooler.  Alles Plug&Play.  Und Eure Mission ist doof. Weil kein Eden. Doof.
+
 Kurze Antwort: Jaja, deine Mudda.
 
 Lange Antwort: Die meisten Dinge im Leben sind komplex. Einen Gameserver zu betreiben zum Beispiel.
+
+Wir haben Eden lange getestet und fanden das alles nicht so prickelnd was wir dort sahen an Bugs. Ich sag nur setPosATL.
 
 Wir verlassen uns darauf dass wir jedes Bauprojekt als eigene Map weiterentwickeln und diese mission.sqm Dateien dann mergen. Als Text. Nicht als 'binary large object' weil das grade in Eden so Mode ist.
 
