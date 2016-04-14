@@ -20,3 +20,17 @@ Vielleicht bist Du jemandem in dem Moment gerade grandios auf den Sack gegangen,
 Dies ist ein Open Source Projekt, wir geben (genauso wie armalife und sealdrop) alle unsere Sachen an die Community zurueck.
 
 Es macht keinen Sinn seine Scripte und seinen Code zu verstecken wenn die Sachen sowieso jeder mit PBO Manager aus dem MPMissioncache herausholen kann.  Gegebenenfalls geben wir Credits an Scripten sofern sie gut gemacht sind und nicht aussehen als sind sie mitten in der Nacht um 4 mit Notepad.exe auf einer einzigen Zeile in eine sqm- Datei hineingerotzt worden.  Die meisten Scripte die wir finden (oder woanders klauen, wie man es nimmt) werden von uns erstmal von der Syntax her sauber gemacht, Schrott entfernt, deren Logik beispielsweise auf neuere Altislife RPC Calls portiert und die Sachen dann ordentlich verbaut in unserem 4.4 Server.  Zum Beispiel Ordner von Texturen. Das klingt vielleicht dumm. Aber es macht schon einen anderen Eindruck wenn alles ordentlich in Unterordnern ist.  Das alles ist genug Arbeit um als eigene Leistungserbringung zu gelten - und damit nicht mehr als Diebstahl von "Sourcecode- Eigentum" eines anderen Servers. Der die Scripte ja, Hand aufs Herz, auch nur woanders abgekupfert hat.
+
+## Wieso benutzt Ihr armalife statt sealdrop?
+
+Weil Armalife das zur Zeit am aktivsten entwickelte Projekt ist, es gibt aktive Entwickler, Bugs werden sehr schnell gefixed und die Entwickler sind per Chat und Issue Request direkt erreichbar.
+
+Wenn Apex kommt, also Tanoa, wird Armalife das erste Projekt sein das diese Map liefern kann.
+
+Sealdrop ist nett, basiert aber auf einer sehr alten (und sehr klumpigen) Version von Altislife.
+
+Das macht Entwicklung und Scripting in so einem Umfeld, welches ohnehin schon sehr schwierig ist, ungeheuer aufwendig und stressig. Armalife ist da anders, die Configs und Scripte sehen ordentlich aus und man kann es sehr leicht anpassen.
+
+Tazer beispielsweise. Oder Kabelbinder dazubauen. Oder die Keybindings vom Cmd-Key (auch Windows-Taste genannt) bei Sanis und Cops so disablen dass das Benutzen eines ATM nicht die Wiederbelebung oder Eskortierung eines Spielers verhindert.
+
+Warum das alles Bugs sind? Weil wir Spieler sind und diese Bugs im Spiel finden. Wir fixen die dann. Selber.
