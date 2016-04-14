@@ -1,1 +1,22 @@
-Welcome to the Altis wiki!
+## Wieso seid ihr so verbissen darauf erpicht dass alles fair und balanced ist, dass Cops keine Admins sind und so weiter?
+Wir alle haben zusammen sehr negative Erfahrungen mit ungerechtfertigten Bans, Teamspeakbans, Admintrolling, Rage, Adminabuse, Ghosting, TP, RP- Bruch, Wiedereintritt in Kampfsituationen, Combatlog, Abuse durch Supporter und weitere spassige Angelegenheiten gemacht. Wir wurden beleidigt, beschimpft, bedroht und niedergemacht von Leuten die uns immer den Eindruck vermitteln wollten dass sie etwas besseres sind als wir, mehr Rechte haben, mehr Einfluss haben, so.
+
+Wir hatten einen Haufen Probleme mit solchen Leuten.
+
+Der Grund kann sein dass wir einfach Scheisse sind und nicht wissen wie wir uns zu benehmen haben auf einem Server.
+
+Es kann aber auch sein dass wir einfach nur unseren Spass haben wollen und fair spielen wollen und fair behandelt werden wollen. Und dass keiner von uns gern einen Cop sieht der sich eine grosskalibrige Waffe aus dem Kompensationsgeld der Admingui holt und dann auf die Jagd nach 'normalen' Spielern geht, sei es aus Rache oder aus fehlgeleitetem Gerechtigkeitssinn.
+
+Wenn ein Spieler besser ist als ein Cop (oder besser als ein Admin) dann muss der Cop (oder der Admin) das eben so hinnehmen und gut ist.
+
+## Ich hatte Stress mit den Admins, was soll ich nun tun? Ich dachte der Server ist fair und transparent?
+Bleib erstmal ruhig. Wir bannen sehr selten permanent im TS, meistens wenige Stunden um Ruhe reinzukriegen, auf dem Server wirst Du nur gebannt bei grobem Unfug.
+
+In den meisten Situationen hast Du einfach nur die Regel Nummer 1 auf dem Server verletzt: "don't be a dick. if an admin has to tell you you are a dick, then you are a dick.".
+
+Vielleicht bist Du jemandem in dem Moment gerade grandios auf den Sack gegangen, zum Beispiel weil Du Dich als Admin beworben hast und das erste was man von Dir auf dem Server mitbekommt ist dass Du den Sanis ihre Abschleppfahrzeuge klaust.  Oder weil Du danach die Admin Requests im Ingame- Telefon missbraucht hast und Leute erschossen hast aus Frust oder weil Dir irgendwas nicht gepasst hat.  Das ist alles kein Problem.  Jeder hat mal einen schlechten Tag.  Wenn sich alle beruhigt haben dann probier uns einfach nochmal zu besuchen und etwas vorsichtiger und gelassener an die Sache ranzugehen.  Solltest Du zum Beispiel Bugs finden oder etwas schlecht finden am Server so hilft ein konstruktiver Verbesserungsvorschlag mehr als sinnloses Bashing und sich Aufregen.  Die Leute auf dem Server wollen in Ruhe spielen und die Zeit geniessen die sie dort verbringen.  Wir haben Spieler aus allen Altersgruppen und mit verschiedenen Stufen an Erfahrung.  Die meisten dieser Spieler haben kein Interesse daran irgendwelche Spielmechaniken zu exploiten oder zu lerenn wie man Waffen von Leichen dupen kann und andere Scherze.  Aus dem Alter wo wir mit dem Hexeditor bei Dune2 noch den Spielstand editiert haben um mehr Geld zu haben sind wir schon alle rausgewachsen.  Zur Einordnung unserer Altersgruppe: Dune 2 kam so ca. 1990 raus.
+
+## Was soll der ganze Scheiss hier eigentlich mit Github?
+Dies ist ein Open Source Projekt, wir geben (genauso wie armalife und sealdrop) alle unsere Sachen an die Community zurueck.
+
+Es macht keinen Sinn seine Scripte und seinen Code zu verstecken wenn die Sachen sowieso jeder mit PBO Manager aus dem MPMissioncache herausholen kann.  Gegebenenfalls geben wir Credits an Scripten sofern sie gut gemacht sind und nicht aussehen als sind sie mitten in der Nacht um 4 mit Notepad.exe auf einer einzigen Zeile in eine sqm- Datei hineingerotzt worden.
