@@ -47,7 +47,7 @@ Wir verlassen uns darauf dass wir jedes Bauprojekt als eigene Map weiterentwicke
 
 Vielleicht wird das bald anders. Und wir finden Eden toll. Aber bis dahin finden wir Python toll. Und das automatisierte Einpatchen von ClassXXX Werten und ItemID Werten.
 
-== Ich will Feature XYZ. Ihr habt das nicht. Deshalb find ich Euren Server doof.
+## Ich will Feature XYZ. Ihr habt das nicht. Deshalb find ich Euren Server doof.
 Tja, das ist in der Tat ein Problem. Wir garantieren Dir dass wir uns schlaflos im Bett von links nach rechts und von unten nach oben werfen weil wir Feature XYZ nicht haben.
 
 Wir sind ein Vanillaserver. Altislife so wie es mal gedacht war von Tonic. Pur und unverdorben.
