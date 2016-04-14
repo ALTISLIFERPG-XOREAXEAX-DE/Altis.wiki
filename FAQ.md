@@ -34,3 +34,17 @@ Das macht Entwicklung und Scripting in so einem Umfeld, welches ohnehin schon se
 Tazer beispielsweise. Oder Kabelbinder dazubauen. Oder die Keybindings vom Cmd-Key (auch Windows-Taste genannt) bei Sanis und Cops so disablen dass das Benutzen eines ATM nicht die Wiederbelebung oder Eskortierung eines Spielers verhindert.
 
 Warum das alles unserer Meinung nach Bugs sind? Weil wir Spieler sind und uns diese Sachen im Spiel behindern. Wir fixen diese Sachen dann. Selber.
+
+== Wieso benutzt Ihr xCam statt Eden. Eden ist viel cooler. Und Eure Mission ist doof. Weil kein Eden. Doof.
+Kurze Antwort: Jaja, deine Mudda.
+
+Lange Antwort: Die meisten Dinge im Leben sind komplex. Einen Gameserver zu betreiben zum Beispiel.
+
+Wir verlassen uns darauf dass wir jedes Bauprojekt als eigene Map weiterentwickeln und diese mission.sqm Dateien dann mergen. Als Text. Nicht als 'binary large object' weil das grade in Eden so Mode ist.
+
+Vielleicht wird das bald anders. Und wir finden Eden toll. Aber bis dahin finden wir Python toll. Und das automatisierte Einpatchen von ClassXXX Werten und ItemID Werten.
+
+== Ich will Feature XYZ. Ihr habt das nicht. Deshalb find ich Euren Server doof.
+Tja, das ist in der Tat ein Problem. Wir garantieren Dir dass wir uns schlaflos im Bett von links nach rechts und von unten nach oben werfen weil wir Feature XYZ nicht haben.
+
+Wir sind ein Vanillaserver. Altislife so wie es mal gedacht war von Tonic. Pur und unverdorben.
